@@ -1,0 +1,19 @@
+{
+  "name": "offline",
+  "version": "1.0.0",
+  "description": "KubeLab Offline - pinned browser libraries",
+  "scripts": {
+    "build": "python3 build.py",
+    "test": "python3 test_shell.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@xterm/addon-fit": "0.11.0",
+    "@xterm/xterm": "6.0.0",
+    "codemirror": "5.65.18",
+    "pyodide": "0.27.7"
+  },
+  "private": true
+}

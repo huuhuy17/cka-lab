@@ -1,0 +1,15 @@
+#loading{margin:30px;color:#93baff;line-height:1.7;white-space:pre-wrap}
+.editor{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;background:#202a3b;color:#ecf2ff}
+.editor .CodeMirror{flex:1;min-height:0;font:15px/1.55 "DejaVu Sans Mono",Consolas,monospace;tab-size:2}
+.editor header{height:47px;padding:0 12px;font-size:13px;gap:6px}
+.editor header strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.editor header button{height:32px;padding:0 8px;font-size:12px}
+.editor .editStatus{min-height:33px;padding:7px 12px;background:#18243a;font:13px/1.4 monospace;color:#8ae7c9;white-space:pre-wrap;max-height:25%;overflow:auto}
+.editor .editStatus.warn{color:#ffc4ac}
+.editor .CodeMirror-dialog input{font:15px monospace;color:white}
+.editor .CodeMirror-dialog{background:#101827}
+.off-tools{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.off-tools button{background:#eef4ff;color:#2359bb}
+#status{font:12px Arial,sans-serif}
+@media(max-width:760px){body.editing aside{display:none}.editor .CodeMirror{font-size:13px}}
+.workspace{position:relative}

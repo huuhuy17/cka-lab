@@ -1,0 +1,8 @@
+KubeLab Offline uses these bundled components:
+Pyodide 0.27.7 (MPL-2.0), unmodified browser runtime and Python standard library.
+Source: https://github.com/pyodide/pyodide/tree/0.27.7
+Python: https://github.com/python/cpython
+PyYAML 5.4.1, pure Python package (MIT): https://github.com/yaml/pyyaml
+CodeMirror 5.65.18 (MIT): https://github.com/codemirror/codemirror5
+xterm.js 6.0.0 and addon-fit 0.11.0 (MIT): https://github.com/xtermjs/xterm.js
+See accompanying license texts. Runtime files are embedded for local offline use.

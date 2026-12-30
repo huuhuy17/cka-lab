@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%233675fa' d='M20 1 35 8 39 24 28 38H12L1 24 5 8Z'/%3E%3Ccircle cx='20' cy='20' r='10' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+<title>KubeLab • CKA Simulator</title>
+<link rel="stylesheet" href="/term.css"><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+<div class="brand"><svg width="37" height="37" viewBox="0 0 40 40"><path fill="#3675fa" d="M20 1 35 8 39 24 28 38H12L1 24 5 8Z"/><g stroke="white" stroke-width="2.1" fill="none" stroke-linecap="round"><circle cx="20" cy="20" r="10"/><path d="M20 6v28M6 20h28M10 10l20 20M30 10 10 30"/></g><circle cx="20" cy="20" r="4" fill="white"/></svg>KubeLab</div>
+<span class="subtitle">CKA Simulator</span>
+<div class="time"><i data-i="clock"></i><b id="clock">02:00:00</b><button id="timer" title="Bắt đầu tính giờ"></button></div>
+<button id="docs"><i data-i="book"></i><span>Tài liệu</span></button><button class="primary" id="submit">Nộp bài <i data-i="send"></i></button>
+</header>
+<main>
+<aside>
+<section class="nav">
+<div class="row"><strong>Danh sách câu hỏi</strong><span id="progress"></span></div>
+<div id="grid"></div>
+<div class="legend"><span><em></em>Chưa làm</span><span><em></em>Đã làm</span><span><i data-i="flag"></i>Đánh dấu</span></div>
+</section>
+<article id="task"></article>
+<div class="controls"><button id="prev" title="Câu trước"><i data-i="left"></i></button><button id="done"><i data-i="check"></i><span>Đã làm</span></button><button id="next" class="primary">Câu tiếp <i data-i="right"></i></button></div>
+</aside>
+<div id="split"></div>
+<section class="workspace">
+<div class="toolbar"><div id="tabs"></div><button id="add" title="Mở terminal"><i data-i="plus"></i></button><div class="space"></div><button id="notes" title="Ghi chú"><i data-i="note"></i></button><button id="clear" title="Xóa màn hình"><i data-i="trash"></i></button><button id="expand" title="Phóng to terminal"><i data-i="expand"></i></button></div>
+<div id="shells"></div>
+<footer><span id="status">Đang kết nối</span><span class="space"></span><span>kubectl mô phỏng</span><span>UTF-8</span><span id="size"></span></footer>
+</section>
+</main>
+<dialog id="dialog"></dialog><div id="toast"></div>
+<script src="/term.js"></script><script src="/fit.js"></script><script src="/app.js"></script>
+</body></html>

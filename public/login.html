@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KubeLab • Đăng nhập</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0e182b;color:#19253a;font:16px/1.5 Arial,sans-serif;display:grid;place-items:center;min-height:100dvh;padding:20px}main{width:min(425px,100%)}header{display:flex;align-items:center;gap:12px;color:white;font-size:24px;font-weight:bold;margin-bottom:24px}header span{margin-left:auto;font-size:12px;letter-spacing:2px;color:#9cc1ff}form{background:white;border-radius:16px;padding:32px}h1{margin:0;font-size:26px;letter-spacing:-.7px}p{color:#5b6980;font-size:14px;margin:8px 0 24px}label{display:block;font-size:14px;font-weight:bold;margin:18px 0 6px}input,button{border-radius:7px;font:inherit;width:100%;padding:11px;border:1px solid #ced7e5}input:focus{outline:2px solid #427aff}button{background:#2563eb;color:white;border:none;cursor:pointer;margin-top:20px;font-weight:bold}button:hover{background:#174ccb}small{display:block;color:#ad381e;margin-top:10px}footer{color:#9daec7;font-size:13px;margin:18px 0;text-align:center}
+</style>
+<main><header><svg width="36" height="36" viewBox="0 0 40 40"><path fill="#3675fa" d="M20 1 35 8 39 24 28 38H12L1 24 5 8Z"/><g stroke="white" stroke-width="2" fill="none"><circle cx="20" cy="20" r="10"/><path d="M20 6v28M6 20h28M10 10l20 20M30 10 10 30"/></g></svg>KubeLab<span>CKA • LAN</span></header>
+<form method="post" action="/login"><h1>Đăng nhập phòng thi</h1><p>Dùng tài khoản được cấp để mở hai đề thực hành và tiếp tục bài đã lưu.</p>
+<label for="name">Tên đăng nhập</label><input id="name" name="name" autocomplete="username" required maxlength="24" autofocus>
+<label for="password">Mật khẩu</label><input type="password" id="password" name="password" autocomplete="current-password" required maxlength="128">
+<small role="alert"><!--error--></small><button>Vào phòng thi →</button></form>
+<footer>Lab 01 · 16 câu &nbsp; / &nbsp; Lab 02 · 20 câu nâng cao</footer></main></html>
